@@ -1,0 +1,643 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1372 885" width="2744" height="1770" font-family="'Times New Roman', Times, 'Liberation Serif', 'Nimbus Roman', serif" xmlns:c2pa="http://c2pa.org/manifest">
+<title>Tabella cronostratigrafica internazionale</title>
+<defs>
+<symbol id="spike" viewBox="0 0 12 12"><path d="M1 11 L3.3 4.4 L7.6 8.7 Z" fill="#f3c232" stroke="#fff4c0" stroke-width=".7" stroke-linejoin="round"/><path d="M3.4 3.2 L5.2 1.4 L10.8 7 L9 8.8 Z" fill="#d9a21a" stroke="#fff4c0" stroke-width=".7" stroke-linejoin="round"/></symbol>
+<symbol id="clock" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="#000" stroke="#dcdcdc" stroke-width="1.2"/><path d="M7 3.4 V7.4 H10.2" fill="none" stroke="#f0f0f0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs>
+<rect width="1372" height="885" fill="#000"/>
+<rect x="70.00" y="97.37" width="18.42" height="427.89" fill="#0f0b04" stroke="#9a7a22" stroke-width="0.7"/>
+<text x="79.21" y="311.32" font-size="15.50" fill="#eaae48" text-anchor="middle" dy="0.33em" transform="rotate(-90 79.21 311.32)">Cenozoico</text>
+<rect x="70.00" y="525.26" width="18.42" height="303.69" fill="#0a2434" stroke="#2f7fa8" stroke-width="0.7"/>
+<text x="79.21" y="677.11" font-size="15.50" fill="#58c8ec" text-anchor="middle" dy="0.33em" transform="rotate(-90 79.21 677.11)">Mesozoico</text>
+<rect x="50.53" y="97.37" width="18.42" height="731.58" fill="#081a21" stroke="#2f6f86" stroke-width="0.7"/>
+<text x="59.74" y="463.16" font-size="16.58" fill="#c7ecf8" text-anchor="middle" dy="0.33em" transform="rotate(-90 59.74 463.16)">Fanerozoico</text>
+<rect x="88.95" y="97.37" width="24.21" height="86.31" fill="#2b1d0a" stroke="#a77a2a" stroke-width="0.7"/>
+<text x="101.05" y="140.53" font-size="16.50" fill="#eaa84a" text-anchor="middle" dy="0.33em" transform="rotate(-90 101.05 140.53)">Quaternario</text>
+<rect x="88.95" y="183.68" width="24.21" height="146.85" fill="#2b2408" stroke="#a68a2a" stroke-width="0.7"/>
+<text x="101.05" y="257.11" font-size="16.50" fill="#e8b83e" text-anchor="middle" dy="0.33em" transform="rotate(-90 101.05 257.11)">Neogene</text>
+<rect x="88.95" y="330.53" width="24.21" height="194.73" fill="#2a1409" stroke="#a8602e" stroke-width="0.7"/>
+<text x="101.05" y="427.89" font-size="16.50" fill="#ee8a54" text-anchor="middle" dy="0.33em" transform="rotate(-90 101.05 427.89)">Paleogene</text>
+<rect x="88.95" y="525.26" width="24.21" height="303.69" fill="#33421c" stroke="#86a634" stroke-width="0.7"/>
+<text x="101.05" y="677.11" font-size="16.50" fill="#b8e24c" text-anchor="middle" dy="0.33em" transform="rotate(-90 101.05 677.11)">Cretacico</text>
+<rect x="113.68" y="97.37" width="73.68" height="23.16" fill="#130d05" stroke="#a77a2a" stroke-width="0.7"/>
+<text x="153.53" y="108.95" font-size="16.00" fill="#eaa84a" text-anchor="middle" dy="0.33em">Olocene</text>
+<rect x="113.68" y="120.53" width="73.68" height="63.15" fill="#130d05" stroke="#a77a2a" stroke-width="0.7"/>
+<text x="153.53" y="152.11" font-size="14.40" fill="#eaa84a" text-anchor="middle" dy="0.33em">Pleistocene</text>
+<rect x="113.68" y="183.68" width="73.68" height="32.11" fill="#15110a" stroke="#a68a2a" stroke-width="0.7"/>
+<text x="153.53" y="199.74" font-size="16.00" fill="#e8b83e" text-anchor="middle" dy="0.33em">Pliocene</text>
+<rect x="113.68" y="215.79" width="73.68" height="114.74" fill="#15110a" stroke="#a68a2a" stroke-width="0.7"/>
+<text x="153.53" y="273.16" font-size="16.00" fill="#e8b83e" text-anchor="middle" dy="0.33em">Miocene</text>
+<rect x="113.68" y="330.53" width="73.68" height="48.42" fill="#150b07" stroke="#a8602e" stroke-width="0.7"/>
+<text x="153.53" y="354.74" font-size="16.00" fill="#ee8a54" text-anchor="middle" dy="0.33em">Oligocene</text>
+<rect x="113.68" y="378.95" width="73.68" height="92.10" fill="#150b07" stroke="#a8602e" stroke-width="0.7"/>
+<text x="153.53" y="425.00" font-size="16.00" fill="#ee8a54" text-anchor="middle" dy="0.33em">Eocene</text>
+<rect x="113.68" y="471.05" width="73.68" height="54.21" fill="#150b07" stroke="#a8602e" stroke-width="0.7"/>
+<text x="153.53" y="498.16" font-size="16.00" fill="#ee8a54" text-anchor="middle" dy="0.33em">Paleocene</text>
+<rect x="113.68" y="525.26" width="73.68" height="145.79" fill="#1d2810" stroke="#86a634" stroke-width="0.7"/>
+<text x="153.53" y="598.16" font-size="16.00" fill="#c6ee60" text-anchor="middle" dy="0.33em">Superiore</text>
+<rect x="113.68" y="671.05" width="73.68" height="157.90" fill="#1d2810" stroke="#86a634" stroke-width="0.7"/>
+<text x="153.53" y="750.00" font-size="16.00" fill="#c6ee60" text-anchor="middle" dy="0.33em">Inferiore</text>
+<text x="181.58" y="100.53" font-size="7.50" fill="#eaa84a" text-anchor="middle" dy="0.33em">S</text>
+<text x="181.58" y="108.42" font-size="7.50" fill="#eaa84a" text-anchor="middle" dy="0.33em">M</text>
+<text x="181.58" y="116.32" font-size="7.50" fill="#eaa84a" text-anchor="middle" dy="0.33em">I</text>
+<text x="181.58" y="126.84" font-size="7.50" fill="#eaa84a" text-anchor="middle" dy="0.33em">S</text>
+<text x="181.58" y="140.00" font-size="7.50" fill="#eaa84a" text-anchor="middle" dy="0.33em">M</text>
+<text x="181.58" y="166.84" font-size="7.50" fill="#eaa84a" text-anchor="middle" dy="0.33em">I</text>
+<text x="181.58" y="190.00" font-size="7.50" fill="#eaa84a" text-anchor="middle" dy="0.33em">S</text>
+<text x="181.58" y="207.89" font-size="7.50" fill="#eaa84a" text-anchor="middle" dy="0.33em">I</text>
+<text x="181.58" y="235.26" font-size="7.50" fill="#eaa84a" text-anchor="middle" dy="0.33em">S</text>
+<text x="181.58" y="274.74" font-size="7.50" fill="#eaa84a" text-anchor="middle" dy="0.33em">M</text>
+<text x="181.58" y="311.58" font-size="7.50" fill="#eaa84a" text-anchor="middle" dy="0.33em">I</text>
+<rect x="187.89" y="97.37" width="98.42" height="7.37" fill="#130d05" stroke="#a77a2a" stroke-width="0.7"/>
+<text x="233.11" y="101.05" font-size="7.00" fill="#f4b872" text-anchor="middle" dy="0.33em">Meghalayano</text>
+<use href="#spike" x="272.82" y="95.55" width="11" height="11"/>
+<rect x="187.89" y="104.74" width="98.42" height="7.89" fill="#130d05" stroke="#a77a2a" stroke-width="0.7"/>
+<text x="233.11" y="108.68" font-size="7.50" fill="#f4b872" text-anchor="middle" dy="0.33em">Nordgrippiano</text>
+<use href="#spike" x="272.82" y="103.18" width="11" height="11"/>
+<rect x="187.89" y="112.63" width="98.42" height="7.90" fill="#130d05" stroke="#a77a2a" stroke-width="0.7"/>
+<text x="233.11" y="116.58" font-size="7.50" fill="#f4b872" text-anchor="middle" dy="0.33em">Groenlandiano</text>
+<use href="#spike" x="272.82" y="111.08" width="11" height="11"/>
+<rect x="187.89" y="120.53" width="98.42" height="11.05" fill="#130d05" stroke="#a77a2a" stroke-width="0.7"/>
+<text x="237.11" y="126.05" font-size="11.27" fill="#f4b872" text-anchor="middle" dy="0.33em" font-style="italic">Superiore</text>
+<rect x="187.89" y="131.58" width="98.42" height="16.84" fill="#130d05" stroke="#a77a2a" stroke-width="0.7"/>
+<text x="233.11" y="140.00" font-size="14.00" fill="#f4b872" text-anchor="middle" dy="0.33em">Chibaniano</text>
+<use href="#spike" x="272.82" y="134.50" width="11" height="11"/>
+<rect x="187.89" y="148.42" width="98.42" height="17.90" fill="#130d05" stroke="#a77a2a" stroke-width="0.7"/>
+<text x="233.11" y="157.37" font-size="14.00" fill="#f4b872" text-anchor="middle" dy="0.33em">Calabriano</text>
+<use href="#spike" x="272.82" y="151.87" width="11" height="11"/>
+<rect x="187.89" y="166.32" width="98.42" height="17.36" fill="#130d05" stroke="#a77a2a" stroke-width="0.7"/>
+<text x="233.11" y="175.00" font-size="14.00" fill="#f4b872" text-anchor="middle" dy="0.33em">Gelasiano</text>
+<use href="#spike" x="272.82" y="169.50" width="11" height="11"/>
+<rect x="187.89" y="183.68" width="98.42" height="15.79" fill="#15110a" stroke="#a68a2a" stroke-width="0.7"/>
+<text x="233.11" y="191.58" font-size="14.00" fill="#f5c680" text-anchor="middle" dy="0.33em">Piacenziano</text>
+<use href="#spike" x="272.82" y="186.08" width="11" height="11"/>
+<rect x="187.89" y="199.47" width="98.42" height="16.32" fill="#15110a" stroke="#a68a2a" stroke-width="0.7"/>
+<text x="233.11" y="207.63" font-size="14.00" fill="#f5c680" text-anchor="middle" dy="0.33em">Zancleano</text>
+<use href="#spike" x="272.82" y="202.13" width="11" height="11"/>
+<rect x="187.89" y="215.79" width="98.42" height="19.47" fill="#15110a" stroke="#a68a2a" stroke-width="0.7"/>
+<text x="233.11" y="225.53" font-size="14.00" fill="#f5c680" text-anchor="middle" dy="0.33em">Messiniano</text>
+<use href="#spike" x="272.82" y="222.26" width="11" height="11"/>
+<rect x="187.89" y="235.26" width="98.42" height="21.58" fill="#15110a" stroke="#a68a2a" stroke-width="0.7"/>
+<text x="233.11" y="246.05" font-size="14.00" fill="#f5c680" text-anchor="middle" dy="0.33em">Tortoniano</text>
+<use href="#spike" x="272.82" y="243.84" width="11" height="11"/>
+<rect x="187.89" y="256.84" width="98.42" height="18.42" fill="#15110a" stroke="#a68a2a" stroke-width="0.7"/>
+<text x="233.11" y="266.05" font-size="13.31" fill="#f5c680" text-anchor="middle" dy="0.33em">Serravalliano</text>
+<use href="#spike" x="272.82" y="260.55" width="11" height="11"/>
+<rect x="187.89" y="275.26" width="98.42" height="16.32" fill="#15110a" stroke="#a68a2a" stroke-width="0.7"/>
+<text x="233.11" y="283.42" font-size="14.00" fill="#f5c680" text-anchor="middle" dy="0.33em">Langhiano</text>
+<use href="#spike" x="272.82" y="277.92" width="11" height="11"/>
+<rect x="187.89" y="291.58" width="98.42" height="21.58" fill="#15110a" stroke="#a68a2a" stroke-width="0.7"/>
+<text x="237.11" y="302.37" font-size="14.00" fill="#f5c680" text-anchor="middle" dy="0.33em">Burdigaliano</text>
+<rect x="187.89" y="313.16" width="98.42" height="17.37" fill="#15110a" stroke="#a68a2a" stroke-width="0.7"/>
+<text x="233.11" y="321.84" font-size="14.00" fill="#f5c680" text-anchor="middle" dy="0.33em">Aquitaniano</text>
+<use href="#spike" x="272.82" y="316.34" width="11" height="11"/>
+<rect x="187.89" y="330.53" width="98.42" height="22.10" fill="#150b07" stroke="#a8602e" stroke-width="0.7"/>
+<text x="233.11" y="341.58" font-size="14.00" fill="#f4aa78" text-anchor="middle" dy="0.33em">Cattiano</text>
+<use href="#spike" x="272.82" y="339.63" width="11" height="11"/>
+<rect x="187.89" y="352.63" width="98.42" height="26.32" fill="#150b07" stroke="#a8602e" stroke-width="0.7"/>
+<text x="233.11" y="365.79" font-size="14.00" fill="#f4aa78" text-anchor="middle" dy="0.33em">Rupeliano</text>
+<use href="#spike" x="272.82" y="365.95" width="11" height="11"/>
+<rect x="187.89" y="378.95" width="98.42" height="22.63" fill="#150b07" stroke="#a8602e" stroke-width="0.7"/>
+<text x="233.11" y="390.26" font-size="14.00" fill="#f4aa78" text-anchor="middle" dy="0.33em">Priaboniano</text>
+<use href="#spike" x="272.82" y="388.58" width="11" height="11"/>
+<rect x="187.89" y="401.58" width="98.42" height="14.74" fill="#150b07" stroke="#a8602e" stroke-width="0.7"/>
+<text x="237.11" y="408.95" font-size="14.00" fill="#f4aa78" text-anchor="middle" dy="0.33em">Bartoniano</text>
+<rect x="187.89" y="416.32" width="98.42" height="26.31" fill="#150b07" stroke="#a8602e" stroke-width="0.7"/>
+<text x="233.11" y="429.47" font-size="14.00" fill="#f4aa78" text-anchor="middle" dy="0.33em">Luteziano</text>
+<use href="#spike" x="272.82" y="429.63" width="11" height="11"/>
+<rect x="187.89" y="442.63" width="98.42" height="28.42" fill="#150b07" stroke="#a8602e" stroke-width="0.7"/>
+<text x="233.11" y="456.84" font-size="14.00" fill="#f4aa78" text-anchor="middle" dy="0.33em">Ypresiano</text>
+<use href="#spike" x="272.82" y="458.05" width="11" height="11"/>
+<rect x="187.89" y="471.05" width="98.42" height="15.79" fill="#150b07" stroke="#a8602e" stroke-width="0.7"/>
+<text x="233.11" y="478.95" font-size="14.00" fill="#f4aa78" text-anchor="middle" dy="0.33em">Thanetiano</text>
+<use href="#spike" x="272.82" y="473.45" width="11" height="11"/>
+<rect x="187.89" y="486.84" width="98.42" height="17.90" fill="#150b07" stroke="#a8602e" stroke-width="0.7"/>
+<text x="233.11" y="495.79" font-size="14.00" fill="#f4aa78" text-anchor="middle" dy="0.33em">Selandiano</text>
+<use href="#spike" x="272.82" y="490.29" width="11" height="11"/>
+<rect x="187.89" y="504.74" width="98.42" height="20.52" fill="#150b07" stroke="#a8602e" stroke-width="0.7"/>
+<text x="233.11" y="515.00" font-size="14.00" fill="#f4aa78" text-anchor="middle" dy="0.33em">Daniano</text>
+<use href="#spike" x="272.82" y="512.26" width="11" height="11"/>
+<rect x="187.89" y="525.26" width="98.42" height="27.37" fill="#1d2810" stroke="#86a634" stroke-width="0.7"/>
+<text x="233.11" y="538.95" font-size="12.36" fill="#dcf47e" text-anchor="middle" dy="0.33em">Maastrichtiano</text>
+<use href="#spike" x="272.82" y="539.63" width="11" height="11"/>
+<rect x="187.89" y="552.63" width="98.42" height="33.16" fill="#1d2810" stroke="#86a634" stroke-width="0.7"/>
+<text x="233.11" y="569.21" font-size="14.00" fill="#dcf47e" text-anchor="middle" dy="0.33em">Campaniano</text>
+<use href="#spike" x="272.82" y="572.79" width="11" height="11"/>
+<rect x="187.89" y="585.79" width="98.42" height="16.84" fill="#1d2810" stroke="#86a634" stroke-width="0.7"/>
+<text x="233.11" y="594.21" font-size="14.00" fill="#dcf47e" text-anchor="middle" dy="0.33em">Santoniano</text>
+<use href="#spike" x="272.82" y="588.71" width="11" height="11"/>
+<rect x="187.89" y="602.63" width="98.42" height="20.53" fill="#1d2810" stroke="#86a634" stroke-width="0.7"/>
+<text x="233.11" y="612.89" font-size="14.00" fill="#dcf47e" text-anchor="middle" dy="0.33em">Coniaciano</text>
+<use href="#spike" x="272.82" y="610.16" width="11" height="11"/>
+<rect x="187.89" y="623.16" width="98.42" height="23.68" fill="#1d2810" stroke="#86a634" stroke-width="0.7"/>
+<text x="233.11" y="635.00" font-size="14.00" fill="#dcf47e" text-anchor="middle" dy="0.33em">Turoniano</text>
+<use href="#spike" x="272.82" y="633.84" width="11" height="11"/>
+<rect x="187.89" y="646.84" width="98.42" height="24.21" fill="#1d2810" stroke="#86a634" stroke-width="0.7"/>
+<text x="233.11" y="658.95" font-size="14.00" fill="#dcf47e" text-anchor="middle" dy="0.33em">Cenomaniano</text>
+<use href="#spike" x="272.82" y="658.05" width="11" height="11"/>
+<rect x="187.89" y="671.05" width="98.42" height="35.27" fill="#1d2810" stroke="#86a634" stroke-width="0.7"/>
+<text x="233.11" y="688.68" font-size="14.00" fill="#dcf47e" text-anchor="middle" dy="0.33em">Albiano</text>
+<use href="#spike" x="272.82" y="693.32" width="11" height="11"/>
+<rect x="187.89" y="706.32" width="98.42" height="27.36" fill="#1d2810" stroke="#86a634" stroke-width="0.7"/>
+<text x="237.11" y="720.00" font-size="14.00" fill="#dcf47e" text-anchor="middle" dy="0.33em">Aptiano</text>
+<rect x="187.89" y="733.68" width="98.42" height="22.11" fill="#1d2810" stroke="#86a634" stroke-width="0.7"/>
+<text x="233.11" y="744.74" font-size="14.00" fill="#dcf47e" text-anchor="middle" dy="0.33em">Barremiano</text>
+<use href="#spike" x="272.82" y="742.79" width="11" height="11"/>
+<rect x="187.89" y="755.79" width="98.42" height="23.16" fill="#1d2810" stroke="#86a634" stroke-width="0.7"/>
+<text x="233.11" y="767.37" font-size="14.00" fill="#dcf47e" text-anchor="middle" dy="0.33em">Hauteriviano</text>
+<use href="#spike" x="272.82" y="765.95" width="11" height="11"/>
+<rect x="187.89" y="778.95" width="98.42" height="26.31" fill="#1d2810" stroke="#86a634" stroke-width="0.7"/>
+<text x="237.11" y="792.11" font-size="14.00" fill="#dcf47e" text-anchor="middle" dy="0.33em">Valanginiano</text>
+<rect x="187.89" y="805.26" width="98.42" height="23.69" fill="#1d2810" stroke="#86a634" stroke-width="0.7"/>
+<text x="237.11" y="817.11" font-size="14.00" fill="#dcf47e" text-anchor="middle" dy="0.33em">Berriasiano</text>
+<text x="317.37" y="96.32" font-size="9.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">presente</text>
+<text x="317.37" y="103.68" font-size="9.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">0,0042</text>
+<text x="317.37" y="111.58" font-size="9.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">0,0082</text>
+<text x="317.37" y="121.05" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">0,0117</text>
+<text x="317.37" y="131.58" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">0,129</text>
+<text x="317.37" y="146.84" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">0,774</text>
+<text x="317.37" y="164.21" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">1,80</text>
+<text x="317.37" y="180.53" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">2,58</text>
+<text x="317.37" y="197.89" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">3,600</text>
+<text x="317.37" y="215.26" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">5,333</text>
+<text x="317.37" y="232.11" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">7,246</text>
+<text x="317.37" y="252.63" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">11,63</text>
+<text x="317.37" y="271.58" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">13,82</text>
+<text x="317.37" y="289.47" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">15,98</text>
+<text x="317.37" y="311.58" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">20,44</text>
+<text x="317.37" y="330.00" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">23,03</text>
+<text x="317.37" y="351.05" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">27,82</text>
+<text x="317.37" y="378.42" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">33,9</text>
+<text x="317.37" y="401.58" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">37,71</text>
+<text x="317.37" y="415.79" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">41,2</text>
+<text x="317.37" y="442.11" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">47,8</text>
+<text x="317.37" y="470.53" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">56,0</text>
+<text x="317.37" y="485.79" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">59,2</text>
+<text x="317.37" y="503.68" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">61,6</text>
+<text x="317.37" y="525.26" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">66,0</text>
+<text x="317.37" y="552.11" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">72,1 ±0,2</text>
+<text x="317.37" y="585.26" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">83,6 ±0,2</text>
+<text x="317.37" y="600.53" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">86,3 ±0,5</text>
+<text x="317.37" y="622.11" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">89,8 ±0,3</text>
+<text x="317.37" y="646.84" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">93,9</text>
+<text x="317.37" y="670.53" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">100,5</text>
+<text x="317.37" y="705.26" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">~ 113,0</text>
+<text x="317.37" y="734.21" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">~ 121,4</text>
+<text x="317.37" y="751.05" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">125,77</text>
+<text x="317.37" y="778.42" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">~ 132,6</text>
+<text x="317.37" y="803.68" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">~ 139,8</text>
+<text x="317.37" y="827.89" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">~ 145,0</text>
+<text x="55.79" y="90.53" font-size="13.50" fill="#f0f0f0" text-anchor="start" dy="0.33em" transform="rotate(-62 55.79 90.53)">Eonotema / Eone</text>
+<text x="74.74" y="90.53" font-size="13.50" fill="#f0f0f0" text-anchor="start" dy="0.33em" transform="rotate(-62 74.74 90.53)">Eratema / Era</text>
+<text x="94.21" y="90.53" font-size="13.50" fill="#f0f0f0" text-anchor="start" dy="0.33em" transform="rotate(-62 94.21 90.53)">Sistema / Periodo</text>
+<text x="148.95" y="83.68" font-size="13.50" fill="#f0f0f0" text-anchor="middle" dy="0.33em">Serie / Epoca</text>
+<text x="236.84" y="83.68" font-size="13.50" fill="#f0f0f0" text-anchor="middle" dy="0.33em">Piano / Età</text>
+<text x="277.89" y="91.58" font-size="13.00" fill="#f0f0f0" text-anchor="start" dy="0.33em" transform="rotate(-90 277.89 91.58)">GSSP</text>
+<text x="323.37" y="74.74" font-size="13.50" fill="#f0f0f0" text-anchor="middle" dy="0.33em">Età numerica</text>
+<text x="323.37" y="86.32" font-size="13.50" fill="#f0f0f0" text-anchor="middle" dy="0.33em">(Ma)</text>
+<rect x="387.89" y="97.37" width="16.84" height="368.95" fill="#0a2434" stroke="#2f7fa8" stroke-width="0.7"/>
+<text x="396.32" y="281.84" font-size="15.16" fill="#58c8ec" text-anchor="middle" dy="0.33em" transform="rotate(-90 396.32 281.84)">Mesozoico</text>
+<rect x="387.89" y="466.32" width="16.84" height="362.63" fill="#16241c" stroke="#4a7a5e" stroke-width="0.7"/>
+<text x="396.32" y="647.63" font-size="15.16" fill="#d6e69a" text-anchor="middle" dy="0.33em" transform="rotate(-90 396.32 647.63)">Paleozoico</text>
+<rect x="368.42" y="97.37" width="18.42" height="731.58" fill="#081a21" stroke="#2f6f86" stroke-width="0.7"/>
+<text x="377.63" y="463.16" font-size="16.58" fill="#c7ecf8" text-anchor="middle" dy="0.33em" transform="rotate(-90 377.63 463.16)">Fanerozoico</text>
+<rect x="405.79" y="97.37" width="23.16" height="210.00" fill="#08202a" stroke="#22708f" stroke-width="0.7"/>
+<text x="417.37" y="202.37" font-size="16.50" fill="#5cc0e2" text-anchor="middle" dy="0.33em" transform="rotate(-90 417.37 202.37)">Giurassico</text>
+<rect x="405.79" y="307.37" width="23.16" height="158.95" fill="#3a2048" stroke="#8c48a8" stroke-width="0.7"/>
+<text x="417.37" y="386.84" font-size="16.50" fill="#e6a6f0" text-anchor="middle" dy="0.33em" transform="rotate(-90 417.37 386.84)">Triassico</text>
+<rect x="405.79" y="466.32" width="23.16" height="182.63" fill="#2c1209" stroke="#a04629" stroke-width="0.7"/>
+<text x="417.37" y="557.63" font-size="16.50" fill="#f0845a" text-anchor="middle" dy="0.33em" transform="rotate(-90 417.37 557.63)">Permiano</text>
+<rect x="405.79" y="648.95" width="21.05" height="180.00" fill="#2f7f7a" stroke="#3c9c92" stroke-width="0.7"/>
+<text x="416.32" y="738.95" font-size="16.50" fill="#07110f" text-anchor="middle" dy="0.33em" transform="rotate(-90 416.32 738.95)">Carbonifero</text>
+<rect x="427.37" y="648.95" width="19.47" height="83.68" fill="#3d8f8c" stroke="#3c9c92" stroke-width="0.7"/>
+<text x="437.11" y="690.79" font-size="12.61" fill="#07110f" text-anchor="middle" dy="0.33em" transform="rotate(-90 437.11 690.79)">Pennsylvaniano</text>
+<rect x="427.37" y="732.63" width="19.47" height="96.32" fill="#5b8a68" stroke="#3c9c92" stroke-width="0.7"/>
+<text x="437.11" y="780.79" font-size="13.00" fill="#07110f" text-anchor="middle" dy="0.33em" transform="rotate(-90 437.11 780.79)">Mississippiano</text>
+<rect x="429.47" y="97.37" width="73.16" height="65.79" fill="#06141a" stroke="#22708f" stroke-width="0.7"/>
+<text x="466.05" y="130.26" font-size="16.00" fill="#a9d6f2" text-anchor="middle" dy="0.33em">Superiore</text>
+<rect x="429.47" y="163.16" width="73.16" height="53.16" fill="#06141a" stroke="#22708f" stroke-width="0.7"/>
+<text x="466.05" y="189.74" font-size="16.00" fill="#a9d6f2" text-anchor="middle" dy="0.33em">Medio</text>
+<rect x="429.47" y="216.32" width="73.16" height="91.05" fill="#06141a" stroke="#22708f" stroke-width="0.7"/>
+<text x="466.05" y="261.84" font-size="16.00" fill="#a9d6f2" text-anchor="middle" dy="0.33em">Inferiore</text>
+<rect x="429.47" y="307.37" width="73.16" height="95.79" fill="#2a1736" stroke="#8c48a8" stroke-width="0.7"/>
+<text x="466.05" y="355.26" font-size="16.00" fill="#ecc8f4" text-anchor="middle" dy="0.33em">Superiore</text>
+<rect x="429.47" y="403.16" width="73.16" height="42.10" fill="#391f48" stroke="#8c48a8" stroke-width="0.7"/>
+<text x="466.05" y="424.21" font-size="16.00" fill="#ecc8f4" text-anchor="middle" dy="0.33em">Medio</text>
+<rect x="429.47" y="445.26" width="73.16" height="21.06" fill="#4c2a5c" stroke="#8c48a8" stroke-width="0.7"/>
+<text x="466.05" y="455.79" font-size="16.00" fill="#ecc8f4" text-anchor="middle" dy="0.33em">Inferiore</text>
+<rect x="429.47" y="466.32" width="73.16" height="33.68" fill="#1a0c08" stroke="#a04629" stroke-width="0.7"/>
+<text x="466.05" y="483.16" font-size="15.72" fill="#f4a07c" text-anchor="middle" dy="0.33em">Lopingiano</text>
+<rect x="429.47" y="500.00" width="73.16" height="57.37" fill="#1a0c08" stroke="#a04629" stroke-width="0.7"/>
+<text x="466.05" y="528.68" font-size="13.10" fill="#f4a07c" text-anchor="middle" dy="0.33em">Guadalupiano</text>
+<rect x="429.47" y="557.37" width="73.16" height="91.58" fill="#1a0c08" stroke="#a04629" stroke-width="0.7"/>
+<text x="466.05" y="603.16" font-size="14.29" fill="#f4a07c" text-anchor="middle" dy="0.33em">Cisuraliano</text>
+<rect x="447.37" y="648.95" width="55.26" height="30.52" fill="#1f2e2e" stroke="#3c9c92" stroke-width="0.7"/>
+<text x="475.00" y="664.21" font-size="12.95" fill="#eef4f4" text-anchor="middle" dy="0.33em">Superiore</text>
+<rect x="447.37" y="679.47" width="55.26" height="26.32" fill="#233636" stroke="#3c9c92" stroke-width="0.7"/>
+<text x="475.00" y="692.63" font-size="15.00" fill="#eef4f4" text-anchor="middle" dy="0.33em">Medio</text>
+<rect x="447.37" y="705.79" width="55.26" height="26.84" fill="#1d3a44" stroke="#3c9c92" stroke-width="0.7"/>
+<text x="475.00" y="719.21" font-size="12.95" fill="#bfe6f4" text-anchor="middle" dy="0.33em">Inferiore</text>
+<rect x="447.37" y="732.63" width="55.26" height="24.74" fill="#3b3a1c" stroke="#3c9c92" stroke-width="0.7"/>
+<text x="475.00" y="745.00" font-size="12.95" fill="#e6d468" text-anchor="middle" dy="0.33em">Superiore</text>
+<rect x="447.37" y="757.37" width="55.26" height="37.89" fill="#2c3c22" stroke="#3c9c92" stroke-width="0.7"/>
+<text x="475.00" y="776.32" font-size="15.00" fill="#cfe88a" text-anchor="middle" dy="0.33em">Medio</text>
+<rect x="447.37" y="795.26" width="55.26" height="33.69" fill="#2a3c2c" stroke="#3c9c92" stroke-width="0.7"/>
+<text x="475.00" y="812.11" font-size="12.95" fill="#b0e4a8" text-anchor="middle" dy="0.33em">Inferiore</text>
+<rect x="503.16" y="97.37" width="110.00" height="23.16" fill="#06141a" stroke="#22708f" stroke-width="0.7"/>
+<text x="558.16" y="108.95" font-size="14.00" fill="#dff0fa" text-anchor="middle" dy="0.33em">Titoniano</text>
+<rect x="503.16" y="120.53" width="110.00" height="20.00" fill="#06141a" stroke="#22708f" stroke-width="0.7"/>
+<text x="554.16" y="130.53" font-size="14.00" fill="#dff0fa" text-anchor="middle" dy="0.33em">Kimmeridgiano</text>
+<use href="#spike" x="599.66" y="127.53" width="11" height="11"/>
+<rect x="503.16" y="140.53" width="110.00" height="22.63" fill="#06141a" stroke="#22708f" stroke-width="0.7"/>
+<text x="558.16" y="151.84" font-size="14.00" fill="#dff0fa" text-anchor="middle" dy="0.33em">Oxfordiano</text>
+<rect x="503.16" y="163.16" width="110.00" height="11.58" fill="#06141a" stroke="#22708f" stroke-width="0.7"/>
+<text x="558.16" y="168.95" font-size="11.81" fill="#a9d6f2" text-anchor="middle" dy="0.33em">Calloviano</text>
+<rect x="503.16" y="174.74" width="110.00" height="12.10" fill="#06141a" stroke="#22708f" stroke-width="0.7"/>
+<text x="554.16" y="180.79" font-size="12.35" fill="#a9d6f2" text-anchor="middle" dy="0.33em">Bathoniano</text>
+<use href="#spike" x="599.66" y="175.29" width="11" height="11"/>
+<rect x="503.16" y="186.84" width="110.00" height="11.58" fill="#06141a" stroke="#22708f" stroke-width="0.7"/>
+<text x="554.16" y="192.63" font-size="11.81" fill="#a9d6f2" text-anchor="middle" dy="0.33em">Bajociano</text>
+<use href="#spike" x="599.66" y="187.13" width="11" height="11"/>
+<rect x="503.16" y="198.42" width="110.00" height="17.90" fill="#06141a" stroke="#22708f" stroke-width="0.7"/>
+<text x="554.16" y="207.37" font-size="14.00" fill="#a9d6f2" text-anchor="middle" dy="0.33em">Aaleniano</text>
+<use href="#spike" x="599.66" y="201.87" width="11" height="11"/>
+<rect x="503.16" y="216.32" width="110.00" height="26.31" fill="#06141a" stroke="#22708f" stroke-width="0.7"/>
+<text x="554.16" y="229.47" font-size="14.00" fill="#7ac6ee" text-anchor="middle" dy="0.33em">Toarciano</text>
+<use href="#spike" x="599.66" y="229.63" width="11" height="11"/>
+<rect x="503.16" y="242.63" width="110.00" height="26.32" fill="#06141a" stroke="#22708f" stroke-width="0.7"/>
+<text x="554.16" y="255.79" font-size="14.00" fill="#7ac6ee" text-anchor="middle" dy="0.33em">Pliensbachiano</text>
+<use href="#spike" x="599.66" y="255.95" width="11" height="11"/>
+<rect x="503.16" y="268.95" width="110.00" height="25.79" fill="#06141a" stroke="#22708f" stroke-width="0.7"/>
+<text x="554.16" y="281.84" font-size="14.00" fill="#7ac6ee" text-anchor="middle" dy="0.33em">Sinemuriano</text>
+<use href="#spike" x="599.66" y="281.74" width="11" height="11"/>
+<rect x="503.16" y="294.74" width="110.00" height="12.63" fill="#06141a" stroke="#22708f" stroke-width="0.7"/>
+<text x="554.16" y="301.05" font-size="12.88" fill="#7ac6ee" text-anchor="middle" dy="0.33em">Hettangiano</text>
+<use href="#spike" x="599.66" y="295.55" width="11" height="11"/>
+<rect x="503.16" y="307.37" width="110.00" height="24.74" fill="#2a1736" stroke="#8c48a8" stroke-width="0.7"/>
+<text x="558.16" y="319.74" font-size="14.00" fill="#f0d2f8" text-anchor="middle" dy="0.33em">Retico</text>
+<rect x="503.16" y="332.11" width="110.00" height="44.73" fill="#2a1736" stroke="#8c48a8" stroke-width="0.7"/>
+<text x="558.16" y="354.47" font-size="14.00" fill="#f0d2f8" text-anchor="middle" dy="0.33em">Norico</text>
+<rect x="503.16" y="376.84" width="110.00" height="26.32" fill="#2a1736" stroke="#8c48a8" stroke-width="0.7"/>
+<text x="554.16" y="390.00" font-size="14.00" fill="#f4b4f4" text-anchor="middle" dy="0.33em">Carnico</text>
+<use href="#spike" x="599.66" y="390.16" width="11" height="11"/>
+<rect x="503.16" y="403.16" width="110.00" height="20.00" fill="#391f48" stroke="#8c48a8" stroke-width="0.7"/>
+<text x="554.16" y="413.16" font-size="14.00" fill="#f0d2f8" text-anchor="middle" dy="0.33em">Ladinico</text>
+<use href="#spike" x="599.66" y="410.16" width="11" height="11"/>
+<rect x="503.16" y="423.16" width="110.00" height="22.10" fill="#391f48" stroke="#8c48a8" stroke-width="0.7"/>
+<text x="558.16" y="434.21" font-size="14.00" fill="#f0d2f8" text-anchor="middle" dy="0.33em">Anisico</text>
+<rect x="503.16" y="445.26" width="110.00" height="10.53" fill="#4c2a5c" stroke="#8c48a8" stroke-width="0.7"/>
+<text x="558.16" y="450.53" font-size="10.74" fill="#f4dcfa" text-anchor="middle" dy="0.33em">Olenekiano</text>
+<rect x="503.16" y="455.79" width="110.00" height="10.53" fill="#4c2a5c" stroke="#8c48a8" stroke-width="0.7"/>
+<text x="554.16" y="461.05" font-size="10.74" fill="#f4dcfa" text-anchor="middle" dy="0.33em">Induano</text>
+<use href="#spike" x="599.66" y="455.55" width="11" height="11"/>
+<rect x="503.16" y="466.32" width="110.00" height="13.68" fill="#1a0c08" stroke="#a04629" stroke-width="0.7"/>
+<text x="554.16" y="473.16" font-size="13.96" fill="#f4a082" text-anchor="middle" dy="0.33em">Changhsingiano</text>
+<use href="#spike" x="599.66" y="467.66" width="11" height="11"/>
+<rect x="503.16" y="480.00" width="110.00" height="20.00" fill="#1a0c08" stroke="#a04629" stroke-width="0.7"/>
+<text x="554.16" y="490.00" font-size="14.00" fill="#f4a082" text-anchor="middle" dy="0.33em">Wuchiapingiano</text>
+<use href="#spike" x="599.66" y="487.00" width="11" height="11"/>
+<rect x="503.16" y="500.00" width="110.00" height="20.00" fill="#1a0c08" stroke="#a04629" stroke-width="0.7"/>
+<text x="554.16" y="510.00" font-size="14.00" fill="#f4a082" text-anchor="middle" dy="0.33em">Capitaniano</text>
+<use href="#spike" x="599.66" y="507.00" width="11" height="11"/>
+<rect x="503.16" y="520.00" width="110.00" height="17.89" fill="#1a0c08" stroke="#a04629" stroke-width="0.7"/>
+<text x="554.16" y="528.95" font-size="14.00" fill="#f4a082" text-anchor="middle" dy="0.33em">Wordiano</text>
+<use href="#spike" x="599.66" y="523.45" width="11" height="11"/>
+<rect x="503.16" y="537.89" width="110.00" height="19.48" fill="#1a0c08" stroke="#a04629" stroke-width="0.7"/>
+<text x="554.16" y="547.63" font-size="14.00" fill="#f4a082" text-anchor="middle" dy="0.33em">Roadiano</text>
+<use href="#spike" x="599.66" y="544.37" width="11" height="11"/>
+<rect x="503.16" y="557.37" width="110.00" height="26.84" fill="#1a0c08" stroke="#a04629" stroke-width="0.7"/>
+<text x="558.16" y="570.79" font-size="14.00" fill="#f4a082" text-anchor="middle" dy="0.33em">Kunguriano</text>
+<rect x="503.16" y="584.21" width="110.00" height="26.32" fill="#1a0c08" stroke="#a04629" stroke-width="0.7"/>
+<text x="554.16" y="597.37" font-size="14.00" fill="#f4a082" text-anchor="middle" dy="0.33em">Artinskiano</text>
+<use href="#spike" x="599.66" y="597.53" width="11" height="11"/>
+<rect x="503.16" y="610.53" width="110.00" height="21.05" fill="#1a0c08" stroke="#a04629" stroke-width="0.7"/>
+<text x="554.16" y="621.05" font-size="14.00" fill="#f4a082" text-anchor="middle" dy="0.33em">Sakmariano</text>
+<use href="#spike" x="599.66" y="618.58" width="11" height="11"/>
+<rect x="503.16" y="631.58" width="110.00" height="17.37" fill="#1a0c08" stroke="#a04629" stroke-width="0.7"/>
+<text x="554.16" y="640.26" font-size="14.00" fill="#f4a082" text-anchor="middle" dy="0.33em">Asseliano</text>
+<use href="#spike" x="599.66" y="634.76" width="11" height="11"/>
+<rect x="503.16" y="648.95" width="110.00" height="20.00" fill="#202e2e" stroke="#3c9c92" stroke-width="0.7"/>
+<text x="558.16" y="658.95" font-size="14.00" fill="#f2f6f6" text-anchor="middle" dy="0.33em">Gzheliano</text>
+<rect x="503.16" y="668.95" width="110.00" height="10.52" fill="#202e2e" stroke="#3c9c92" stroke-width="0.7"/>
+<text x="558.16" y="674.21" font-size="10.74" fill="#f2f6f6" text-anchor="middle" dy="0.33em">Kasimoviano</text>
+<rect x="503.16" y="679.47" width="110.00" height="26.32" fill="#243838" stroke="#3c9c92" stroke-width="0.7"/>
+<text x="558.16" y="692.63" font-size="14.00" fill="#f2f6f6" text-anchor="middle" dy="0.33em">Moscoviano</text>
+<rect x="503.16" y="705.79" width="110.00" height="26.84" fill="#1d3a44" stroke="#3c9c92" stroke-width="0.7"/>
+<text x="554.16" y="719.21" font-size="14.00" fill="#aee4f6" text-anchor="middle" dy="0.33em">Bashkiriano</text>
+<use href="#spike" x="599.66" y="719.63" width="11" height="11"/>
+<rect x="503.16" y="732.63" width="110.00" height="24.74" fill="#3b3a1c" stroke="#3c9c92" stroke-width="0.7"/>
+<text x="558.16" y="745.00" font-size="14.00" fill="#e6d468" text-anchor="middle" dy="0.33em">Serpukhoviano</text>
+<rect x="503.16" y="757.37" width="110.00" height="37.89" fill="#2c3c22" stroke="#3c9c92" stroke-width="0.7"/>
+<text x="554.16" y="776.32" font-size="14.00" fill="#d4ec92" text-anchor="middle" dy="0.33em">Viseano</text>
+<use href="#spike" x="599.66" y="782.26" width="11" height="11"/>
+<rect x="503.16" y="795.26" width="110.00" height="33.69" fill="#2a3c2c" stroke="#3c9c92" stroke-width="0.7"/>
+<text x="554.16" y="812.11" font-size="14.00" fill="#b6eaaa" text-anchor="middle" dy="0.33em">Tournaisiano</text>
+<use href="#spike" x="599.66" y="815.95" width="11" height="11"/>
+<text x="651.05" y="98.42" font-size="9.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">~145,0</text>
+<text x="651.05" y="118.95" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">149,2 ±0,7</text>
+<text x="651.05" y="138.95" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">154,8 ±0,8</text>
+<text x="651.05" y="161.05" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">161,5 ±1,0</text>
+<text x="651.05" y="174.21" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">165,3 ±1,1</text>
+<text x="651.05" y="186.84" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">168,2 ±1,2</text>
+<text x="651.05" y="197.37" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">170,9 ±0,8</text>
+<text x="651.05" y="215.79" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">174,7 ±0,8</text>
+<text x="651.05" y="242.11" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">184,2 ±0,3</text>
+<text x="651.05" y="268.42" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">192,9 ±0,3</text>
+<text x="651.05" y="294.74" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">199,5 ±0,3</text>
+<text x="651.05" y="306.84" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">201,4 ±0,2</text>
+<text x="651.05" y="332.11" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">~ 208,5</text>
+<text x="651.05" y="376.32" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">~ 227</text>
+<text x="651.05" y="402.11" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">~ 237</text>
+<text x="651.05" y="422.11" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">~ 242</text>
+<text x="651.05" y="442.11" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">247,2</text>
+<text x="651.05" y="452.63" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">251,2</text>
+<text x="651.05" y="464.21" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">251,902 ±0,024</text>
+<text x="651.05" y="477.89" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">254,14 ±0,07</text>
+<text x="651.05" y="497.37" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">259,51 ±0,21</text>
+<text x="651.05" y="519.47" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">264,28 ±0,16</text>
+<text x="651.05" y="536.32" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">266,9 ±0,4</text>
+<text x="651.05" y="558.95" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">273,01 ±0,14</text>
+<text x="651.05" y="582.63" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">283,5 ±0,6</text>
+<text x="651.05" y="607.37" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">290,1 ±0,26</text>
+<text x="651.05" y="628.95" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">293,52 ±0,17</text>
+<text x="651.05" y="645.79" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">298,9 ±0,15</text>
+<text x="651.05" y="665.79" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">303,7 ±0,1</text>
+<text x="651.05" y="677.89" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">307,0 ±0,1</text>
+<text x="651.05" y="704.21" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">315,2 ±0,2</text>
+<text x="651.05" y="730.53" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">323,2 ±0,4</text>
+<text x="651.05" y="755.26" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">330,9 ±0,2</text>
+<text x="651.05" y="793.68" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">346,7 ±0,4</text>
+<text x="651.05" y="827.89" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">358,9 ±0,4</text>
+<text x="373.16" y="90.53" font-size="13.50" fill="#f0f0f0" text-anchor="start" dy="0.33em" transform="rotate(-62 373.16 90.53)">Eonotema / Eone</text>
+<text x="392.63" y="90.53" font-size="13.50" fill="#f0f0f0" text-anchor="start" dy="0.33em" transform="rotate(-62 392.63 90.53)">Eratema / Era</text>
+<text x="411.58" y="90.53" font-size="13.50" fill="#f0f0f0" text-anchor="start" dy="0.33em" transform="rotate(-62 411.58 90.53)">Sistema / Periodo</text>
+<text x="466.84" y="83.68" font-size="13.50" fill="#f0f0f0" text-anchor="middle" dy="0.33em">Serie / Epoca</text>
+<text x="557.89" y="83.68" font-size="13.50" fill="#f0f0f0" text-anchor="middle" dy="0.33em">Piano / Età</text>
+<text x="610.00" y="91.58" font-size="13.00" fill="#f0f0f0" text-anchor="start" dy="0.33em" transform="rotate(-90 610.00 91.58)">GSSP</text>
+<text x="657.05" y="74.74" font-size="13.50" fill="#f0f0f0" text-anchor="middle" dy="0.33em">Età numerica</text>
+<text x="657.05" y="86.32" font-size="13.50" fill="#f0f0f0" text-anchor="middle" dy="0.33em">(Ma)</text>
+<rect x="732.37" y="97.37" width="18.42" height="731.58" fill="#16241c" stroke="#4a7a5e" stroke-width="0.7"/>
+<text x="741.58" y="463.16" font-size="15.50" fill="#d6e69a" text-anchor="middle" dy="0.33em" transform="rotate(-90 741.58 463.16)">Paleozoico</text>
+<rect x="712.89" y="97.37" width="18.42" height="731.58" fill="#081a21" stroke="#2f6f86" stroke-width="0.7"/>
+<text x="722.11" y="463.16" font-size="16.58" fill="#c7ecf8" text-anchor="middle" dy="0.33em" transform="rotate(-90 722.11 463.16)">Fanerozoico</text>
+<rect x="751.32" y="97.37" width="23.68" height="211.05" fill="#2e1d0f" stroke="#9a642e" stroke-width="0.7"/>
+<text x="763.16" y="202.89" font-size="16.50" fill="#f0a45e" text-anchor="middle" dy="0.33em" transform="rotate(-90 763.16 202.89)">Devoniano</text>
+<rect x="751.32" y="308.42" width="23.68" height="123.16" fill="#101c1b" stroke="#628f89" stroke-width="0.7"/>
+<text x="763.16" y="370.00" font-size="16.50" fill="#d7ece8" text-anchor="middle" dy="0.33em" transform="rotate(-90 763.16 370.00)">Siluriano</text>
+<rect x="751.32" y="431.58" width="23.68" height="163.68" fill="#0d6a60" stroke="#22b095" stroke-width="0.7"/>
+<text x="763.16" y="513.42" font-size="16.50" fill="#031512" text-anchor="middle" dy="0.33em" transform="rotate(-90 763.16 513.42)">Ordoviciano</text>
+<rect x="751.32" y="595.26" width="23.68" height="233.69" fill="#56683c" stroke="#93b240" stroke-width="0.7"/>
+<text x="763.16" y="712.11" font-size="16.50" fill="#0a1205" text-anchor="middle" dy="0.33em" transform="rotate(-90 763.16 712.11)">Cambriano</text>
+<rect x="776.05" y="97.37" width="75.79" height="81.58" fill="#0e0a06" stroke="#9a642e" stroke-width="0.7"/>
+<text x="813.95" y="138.16" font-size="16.00" fill="#f0a45e" text-anchor="middle" dy="0.33em">Superiore</text>
+<rect x="776.05" y="178.95" width="75.79" height="48.42" fill="#0e0a06" stroke="#9a642e" stroke-width="0.7"/>
+<text x="813.95" y="203.16" font-size="16.00" fill="#f0a45e" text-anchor="middle" dy="0.33em">Medio</text>
+<rect x="776.05" y="227.37" width="75.79" height="81.05" fill="#0e0a06" stroke="#9a642e" stroke-width="0.7"/>
+<text x="813.95" y="267.89" font-size="16.00" fill="#f0a45e" text-anchor="middle" dy="0.33em">Inferiore</text>
+<rect x="776.05" y="308.42" width="75.79" height="20.53" fill="#101a1a" stroke="#628f89" stroke-width="0.7"/>
+<text x="813.95" y="318.68" font-size="15.00" fill="#f2f2f2" text-anchor="middle" dy="0.33em">Pridoli</text>
+<rect x="776.05" y="328.95" width="75.79" height="26.84" fill="#101a1a" stroke="#628f89" stroke-width="0.7"/>
+<text x="813.95" y="342.37" font-size="15.00" fill="#e0eeee" text-anchor="middle" dy="0.33em">Ludlow</text>
+<rect x="776.05" y="355.79" width="75.79" height="25.79" fill="#101a1a" stroke="#628f89" stroke-width="0.7"/>
+<text x="813.95" y="368.68" font-size="15.00" fill="#d4eaf2" text-anchor="middle" dy="0.33em">Wenlock</text>
+<rect x="776.05" y="381.58" width="75.79" height="50.00" fill="#101a1a" stroke="#628f89" stroke-width="0.7"/>
+<text x="813.95" y="406.58" font-size="12.55" fill="#a8ece4" text-anchor="middle" dy="0.33em">Llandoveriano</text>
+<rect x="776.05" y="431.58" width="75.79" height="64.74" fill="#16302c" stroke="#22b095" stroke-width="0.7"/>
+<text x="813.95" y="463.95" font-size="16.00" fill="#b8f2c0" text-anchor="middle" dy="0.33em">Superiore</text>
+<rect x="776.05" y="496.32" width="75.79" height="44.21" fill="#143a36" stroke="#22b095" stroke-width="0.7"/>
+<text x="813.95" y="518.42" font-size="16.00" fill="#d4f4ec" text-anchor="middle" dy="0.33em">Medio</text>
+<rect x="776.05" y="540.53" width="75.79" height="54.73" fill="#0b5a54" stroke="#22b095" stroke-width="0.7"/>
+<text x="813.95" y="567.89" font-size="16.00" fill="#d4f4ec" text-anchor="middle" dy="0.33em">Inferiore</text>
+<rect x="776.05" y="595.26" width="75.79" height="55.27" fill="#12160c" stroke="#93b240" stroke-width="0.7"/>
+<text x="813.95" y="622.89" font-size="16.00" fill="#c8e88a" text-anchor="middle" dy="0.33em">Furongiano</text>
+<rect x="776.05" y="650.53" width="75.79" height="63.68" fill="#1a2210" stroke="#93b240" stroke-width="0.7"/>
+<text x="813.95" y="682.37" font-size="13.60" fill="#c8e88a" text-anchor="middle" dy="0.33em">Miaolingiano</text>
+<rect x="776.05" y="714.21" width="75.79" height="48.42" fill="#2a3320" stroke="#93b240" stroke-width="0.7"/>
+<text x="813.95" y="738.42" font-size="16.00" fill="#c8e88a" text-anchor="middle" dy="0.33em">Serie 2</text>
+<rect x="776.05" y="762.63" width="75.79" height="66.32" fill="#2f3b24" stroke="#93b240" stroke-width="0.7"/>
+<text x="813.95" y="795.79" font-size="12.55" fill="#c8e88a" text-anchor="middle" dy="0.33em">Terreneuviano</text>
+<rect x="852.37" y="97.37" width="108.42" height="49.47" fill="#0e0a06" stroke="#9a642e" stroke-width="0.7"/>
+<text x="902.58" y="122.11" font-size="14.00" fill="#f4b476" text-anchor="middle" dy="0.33em">Famenniano</text>
+<use href="#spike" x="947.29" y="133.84" width="11" height="11"/>
+<rect x="852.37" y="146.84" width="108.42" height="32.11" fill="#0e0a06" stroke="#9a642e" stroke-width="0.7"/>
+<text x="902.58" y="162.89" font-size="14.00" fill="#f4b476" text-anchor="middle" dy="0.33em">Frasniano</text>
+<use href="#spike" x="947.29" y="165.95" width="11" height="11"/>
+<rect x="852.37" y="178.95" width="108.42" height="23.16" fill="#0e0a06" stroke="#9a642e" stroke-width="0.7"/>
+<text x="902.58" y="190.53" font-size="14.00" fill="#f4b476" text-anchor="middle" dy="0.33em">Givetiano</text>
+<use href="#spike" x="947.29" y="189.11" width="11" height="11"/>
+<rect x="852.37" y="202.11" width="108.42" height="25.26" fill="#0e0a06" stroke="#9a642e" stroke-width="0.7"/>
+<text x="902.58" y="214.74" font-size="14.00" fill="#f4b476" text-anchor="middle" dy="0.33em">Eifeliano</text>
+<use href="#spike" x="947.29" y="214.37" width="11" height="11"/>
+<rect x="852.37" y="227.37" width="108.42" height="37.89" fill="#0e0a06" stroke="#9a642e" stroke-width="0.7"/>
+<text x="902.58" y="246.32" font-size="14.00" fill="#f4b476" text-anchor="middle" dy="0.33em">Emsiano</text>
+<use href="#spike" x="947.29" y="252.26" width="11" height="11"/>
+<rect x="852.37" y="265.26" width="108.42" height="14.74" fill="#0e0a06" stroke="#9a642e" stroke-width="0.7"/>
+<text x="902.58" y="272.63" font-size="14.00" fill="#f4b476" text-anchor="middle" dy="0.33em">Pragiano</text>
+<use href="#spike" x="947.29" y="267.13" width="11" height="11"/>
+<rect x="852.37" y="280.00" width="108.42" height="28.42" fill="#0e0a06" stroke="#9a642e" stroke-width="0.7"/>
+<text x="902.58" y="294.21" font-size="14.00" fill="#f4b476" text-anchor="middle" dy="0.33em">Lochkoviano</text>
+<use href="#spike" x="947.29" y="295.42" width="11" height="11"/>
+<rect x="852.37" y="308.42" width="108.42" height="20.53" fill="#101a1a" stroke="#628f89" stroke-width="0.7"/>
+<text x="902.58" y="318.68" font-size="14.00" fill="#eaf2f0" text-anchor="middle" dy="0.33em"></text>
+<use href="#spike" x="947.29" y="315.95" width="11" height="11"/>
+<rect x="852.37" y="328.95" width="108.42" height="12.63" fill="#101a1a" stroke="#628f89" stroke-width="0.7"/>
+<text x="902.58" y="335.26" font-size="12.88" fill="#eaf2f0" text-anchor="middle" dy="0.33em">Ludfordiano</text>
+<use href="#spike" x="947.29" y="329.76" width="11" height="11"/>
+<rect x="852.37" y="341.58" width="108.42" height="14.21" fill="#101a1a" stroke="#628f89" stroke-width="0.7"/>
+<text x="902.58" y="348.68" font-size="14.00" fill="#eaf2f0" text-anchor="middle" dy="0.33em">Gorstiano</text>
+<use href="#spike" x="947.29" y="343.18" width="11" height="11"/>
+<rect x="852.37" y="355.79" width="108.42" height="14.21" fill="#101a1a" stroke="#628f89" stroke-width="0.7"/>
+<text x="902.58" y="362.89" font-size="14.00" fill="#eaf2f0" text-anchor="middle" dy="0.33em">Homeriano</text>
+<use href="#spike" x="947.29" y="357.39" width="11" height="11"/>
+<rect x="852.37" y="370.00" width="108.42" height="11.58" fill="#101a1a" stroke="#628f89" stroke-width="0.7"/>
+<text x="902.58" y="375.79" font-size="11.81" fill="#eaf2f0" text-anchor="middle" dy="0.33em">Sheinwoodiano</text>
+<use href="#spike" x="947.29" y="370.29" width="11" height="11"/>
+<rect x="852.37" y="381.58" width="108.42" height="24.21" fill="#101a1a" stroke="#628f89" stroke-width="0.7"/>
+<text x="902.58" y="393.68" font-size="14.00" fill="#eaf2f0" text-anchor="middle" dy="0.33em">Telychiano</text>
+<use href="#spike" x="947.29" y="392.79" width="11" height="11"/>
+<rect x="852.37" y="405.79" width="108.42" height="12.63" fill="#101a1a" stroke="#628f89" stroke-width="0.7"/>
+<text x="902.58" y="412.11" font-size="12.88" fill="#eaf2f0" text-anchor="middle" dy="0.33em">Aeroniano</text>
+<use href="#spike" x="947.29" y="406.61" width="11" height="11"/>
+<rect x="852.37" y="418.42" width="108.42" height="13.16" fill="#101a1a" stroke="#628f89" stroke-width="0.7"/>
+<text x="902.58" y="425.00" font-size="13.42" fill="#eaf2f0" text-anchor="middle" dy="0.33em">Rhuddaniano</text>
+<use href="#spike" x="947.29" y="419.50" width="11" height="11"/>
+<rect x="852.37" y="431.58" width="108.42" height="14.21" fill="#16302c" stroke="#22b095" stroke-width="0.7"/>
+<text x="902.58" y="438.68" font-size="14.00" fill="#e8f2f2" text-anchor="middle" dy="0.33em">Hirnantiano</text>
+<use href="#spike" x="947.29" y="433.18" width="11" height="11"/>
+<rect x="852.37" y="445.79" width="108.42" height="27.89" fill="#16302c" stroke="#22b095" stroke-width="0.7"/>
+<text x="902.58" y="459.74" font-size="14.00" fill="#dcf2f0" text-anchor="middle" dy="0.33em">Katiano</text>
+<use href="#spike" x="947.29" y="460.68" width="11" height="11"/>
+<rect x="852.37" y="473.68" width="108.42" height="22.64" fill="#16302c" stroke="#22b095" stroke-width="0.7"/>
+<text x="902.58" y="485.00" font-size="14.00" fill="#b8f2c0" text-anchor="middle" dy="0.33em">Sandbiano</text>
+<use href="#spike" x="947.29" y="483.32" width="11" height="11"/>
+<rect x="852.37" y="496.32" width="108.42" height="29.47" fill="#143a36" stroke="#22b095" stroke-width="0.7"/>
+<text x="902.58" y="511.05" font-size="14.00" fill="#d4f4ec" text-anchor="middle" dy="0.33em">Darriwiliano</text>
+<use href="#spike" x="947.29" y="512.79" width="11" height="11"/>
+<rect x="852.37" y="525.79" width="108.42" height="14.74" fill="#143a36" stroke="#22b095" stroke-width="0.7"/>
+<text x="902.58" y="533.16" font-size="14.00" fill="#d4f4ec" text-anchor="middle" dy="0.33em">Dapingiano</text>
+<use href="#spike" x="947.29" y="527.66" width="11" height="11"/>
+<rect x="852.37" y="540.53" width="108.42" height="26.84" fill="#0b5a54" stroke="#22b095" stroke-width="0.7"/>
+<text x="902.58" y="553.95" font-size="14.00" fill="#d4f4ec" text-anchor="middle" dy="0.33em">Floiano</text>
+<use href="#spike" x="947.29" y="554.37" width="11" height="11"/>
+<rect x="852.37" y="567.37" width="108.42" height="27.89" fill="#0b5a54" stroke="#22b095" stroke-width="0.7"/>
+<text x="902.58" y="581.32" font-size="14.00" fill="#d4f4ec" text-anchor="middle" dy="0.33em">Tremadociano</text>
+<use href="#spike" x="947.29" y="582.26" width="11" height="11"/>
+<rect x="852.37" y="595.26" width="108.42" height="21.06" fill="#12160c" stroke="#93b240" stroke-width="0.7"/>
+<text x="906.58" y="605.79" font-size="14.00" fill="#f0f6d0" text-anchor="middle" dy="0.33em" font-style="italic">Piano 10</text>
+<rect x="852.37" y="616.32" width="108.42" height="21.57" fill="#12160c" stroke="#93b240" stroke-width="0.7"/>
+<text x="902.58" y="627.11" font-size="14.00" fill="#f0f6d0" text-anchor="middle" dy="0.33em">Jiangshaniano</text>
+<use href="#spike" x="947.29" y="624.89" width="11" height="11"/>
+<rect x="852.37" y="637.89" width="108.42" height="12.64" fill="#12160c" stroke="#93b240" stroke-width="0.7"/>
+<text x="902.58" y="644.21" font-size="12.88" fill="#f0f6d0" text-anchor="middle" dy="0.33em">Paibiano</text>
+<use href="#spike" x="947.29" y="638.71" width="11" height="11"/>
+<rect x="852.37" y="650.53" width="108.42" height="20.00" fill="#1a2210" stroke="#93b240" stroke-width="0.7"/>
+<text x="902.58" y="660.53" font-size="14.00" fill="#f0f6d0" text-anchor="middle" dy="0.33em">Guzhangiano</text>
+<use href="#spike" x="947.29" y="657.53" width="11" height="11"/>
+<rect x="852.37" y="670.53" width="108.42" height="22.10" fill="#1a2210" stroke="#93b240" stroke-width="0.7"/>
+<text x="902.58" y="681.58" font-size="14.00" fill="#f0f6d0" text-anchor="middle" dy="0.33em">Drumiano</text>
+<use href="#spike" x="947.29" y="679.63" width="11" height="11"/>
+<rect x="852.37" y="692.63" width="108.42" height="21.58" fill="#1a2210" stroke="#93b240" stroke-width="0.7"/>
+<text x="902.58" y="703.42" font-size="14.00" fill="#f0f6d0" text-anchor="middle" dy="0.33em">Wuliuano</text>
+<use href="#spike" x="947.29" y="701.21" width="11" height="11"/>
+<rect x="852.37" y="714.21" width="108.42" height="21.05" fill="#2a3320" stroke="#93b240" stroke-width="0.7"/>
+<text x="906.58" y="724.74" font-size="14.00" fill="#f0f6d0" text-anchor="middle" dy="0.33em" font-style="italic">Piano 4</text>
+<rect x="852.37" y="735.26" width="108.42" height="27.37" fill="#2a3320" stroke="#93b240" stroke-width="0.7"/>
+<text x="906.58" y="748.95" font-size="14.00" fill="#f0f6d0" text-anchor="middle" dy="0.33em" font-style="italic">Piano 3</text>
+<rect x="852.37" y="762.63" width="108.42" height="27.90" fill="#2f3b24" stroke="#93b240" stroke-width="0.7"/>
+<text x="906.58" y="776.58" font-size="14.00" fill="#f0f6d0" text-anchor="middle" dy="0.33em" font-style="italic">Piano 2</text>
+<rect x="852.37" y="790.53" width="108.42" height="38.42" fill="#2f3b24" stroke="#93b240" stroke-width="0.7"/>
+<text x="902.58" y="809.74" font-size="14.00" fill="#f0f6d0" text-anchor="middle" dy="0.33em">Fortuniano</text>
+<use href="#spike" x="947.29" y="815.95" width="11" height="11"/>
+<text x="996.05" y="98.42" font-size="9.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">358,9 ±0,4</text>
+<text x="996.05" y="146.32" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">372,2 ±1,6</text>
+<text x="996.05" y="178.42" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">382,7 ±1,6</text>
+<text x="996.05" y="202.11" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">387,7 ±0,8</text>
+<text x="996.05" y="226.32" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">393,3 ±1,2</text>
+<text x="996.05" y="264.74" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">407,6 ±2,6</text>
+<text x="996.05" y="278.42" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">410,8 ±2,8</text>
+<text x="996.05" y="307.89" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">419,2 ±3,2</text>
+<text x="996.05" y="327.89" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">423,0 ±2,3</text>
+<text x="996.05" y="340.53" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">425,6 ±0,9</text>
+<text x="996.05" y="354.21" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">427,4 ±0,5</text>
+<text x="996.05" y="367.89" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">430,5 ±0,7</text>
+<text x="996.05" y="380.53" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">433,4 ±0,8</text>
+<text x="996.05" y="405.26" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">438,5 ±1,1</text>
+<text x="996.05" y="417.89" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">440,8 ±1,2</text>
+<text x="996.05" y="431.05" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">443,8 ±1,5</text>
+<text x="996.05" y="445.26" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">445,2 ±1,4</text>
+<text x="996.05" y="472.63" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">453,0 ±0,7</text>
+<text x="996.05" y="495.79" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">458,4 ±0,9</text>
+<text x="996.05" y="525.26" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">467,3 ±1,1</text>
+<text x="996.05" y="538.95" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">470,0 ±1,4</text>
+<text x="996.05" y="566.84" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">477,7 ±1,4</text>
+<text x="996.05" y="594.74" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">485,4 ±1,9</text>
+<text x="996.05" y="616.32" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">~ 489,5</text>
+<text x="996.05" y="637.89" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">~ 494</text>
+<text x="996.05" y="650.00" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">~ 497</text>
+<text x="996.05" y="670.53" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">~ 500,5</text>
+<text x="996.05" y="692.11" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">~ 504,5</text>
+<text x="996.05" y="713.68" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">~ 509</text>
+<text x="996.05" y="735.26" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">~ 514</text>
+<text x="996.05" y="762.63" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">~ 521</text>
+<text x="996.05" y="790.53" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">~ 529</text>
+<text x="996.05" y="827.89" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">538,8 ±0,2</text>
+<text x="719.21" y="90.53" font-size="13.50" fill="#f0f0f0" text-anchor="start" dy="0.33em" transform="rotate(-62 719.21 90.53)">Eonotema / Eone</text>
+<text x="737.63" y="90.53" font-size="13.50" fill="#f0f0f0" text-anchor="start" dy="0.33em" transform="rotate(-62 737.63 90.53)">Eratema / Era</text>
+<text x="757.63" y="90.53" font-size="13.50" fill="#f0f0f0" text-anchor="start" dy="0.33em" transform="rotate(-62 757.63 90.53)">Sistema / Periodo</text>
+<text x="814.47" y="83.68" font-size="13.50" fill="#f0f0f0" text-anchor="middle" dy="0.33em">Serie / Epoca</text>
+<text x="906.58" y="83.68" font-size="13.50" fill="#f0f0f0" text-anchor="middle" dy="0.33em">Piano / Età</text>
+<text x="955.00" y="91.58" font-size="13.00" fill="#f0f0f0" text-anchor="start" dy="0.33em" transform="rotate(-90 955.00 91.58)">GSSP</text>
+<text x="1002.05" y="74.74" font-size="13.50" fill="#f0f0f0" text-anchor="middle" dy="0.33em">Età numerica</text>
+<text x="1002.05" y="86.32" font-size="13.50" fill="#f0f0f0" text-anchor="middle" dy="0.33em">(Ma)</text>
+<rect x="1043.68" y="97.37" width="20.53" height="454.74" fill="#130811" stroke="#8c2f66" stroke-width="0.7"/>
+<text x="1053.95" y="324.74" font-size="18.00" fill="#ee5aa6" text-anchor="middle" dy="0.33em" font-style="italic" transform="rotate(-90 1053.95 324.74)">Precambriano</text>
+<rect x="1064.74" y="97.37" width="30.00" height="257.89" fill="#160b10" stroke="#8c3a5a" stroke-width="0.7"/>
+<text x="1079.74" y="226.32" font-size="17.00" fill="#f08aaa" text-anchor="middle" dy="0.33em" transform="rotate(-90 1079.74 226.32)">Proterozoico</text>
+<rect x="1064.74" y="355.26" width="30.00" height="153.69" fill="#240a20" stroke="#a8309c" stroke-width="0.7"/>
+<text x="1079.74" y="432.11" font-size="17.00" fill="#f064c8" text-anchor="middle" dy="0.33em" transform="rotate(-90 1079.74 432.11)">Archeano</text>
+<rect x="1064.74" y="508.95" width="211.58" height="37.89" fill="#4b0f48" stroke="#a02890" stroke-width="0.7"/>
+<text x="1071.05" y="531.05" font-size="17.00" fill="#f0b4ec" text-anchor="start" dy="0.33em">Adeano</text>
+<path d="M1043.68 552.11 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47 V546.84 h2.47 V552.11 h2.47" fill="none" stroke="#a8309c" stroke-width=".8"/>
+<rect x="1095.26" y="97.37" width="80.00" height="66.31" fill="#150a0d" stroke="#a8742a" stroke-width="0.7"/>
+<text x="1135.26" y="124.23" font-size="14.50" fill="#f2a878" text-anchor="middle" dy="0.33em">Neo-</text>
+<text x="1135.26" y="136.83" font-size="14.50" fill="#f2a878" text-anchor="middle" dy="0.33em">proterozoico</text>
+<rect x="1095.26" y="163.68" width="80.00" height="78.95" fill="#150a0d" stroke="#a8742a" stroke-width="0.7"/>
+<text x="1135.26" y="196.86" font-size="14.50" fill="#f4b070" text-anchor="middle" dy="0.33em">Meso-</text>
+<text x="1135.26" y="209.46" font-size="14.50" fill="#f4b070" text-anchor="middle" dy="0.33em">proterozoico</text>
+<rect x="1095.26" y="242.63" width="80.00" height="112.63" fill="#150a0d" stroke="#a63a62" stroke-width="0.7"/>
+<text x="1135.26" y="292.65" font-size="14.50" fill="#f58fa0" text-anchor="middle" dy="0.33em">Paleo-</text>
+<text x="1135.26" y="305.25" font-size="14.50" fill="#f58fa0" text-anchor="middle" dy="0.33em">proterozoico</text>
+<rect x="1095.26" y="355.26" width="80.00" height="33.69" fill="#170812" stroke="#a8309c" stroke-width="0.7"/>
+<text x="1135.26" y="365.81" font-size="14.50" fill="#ff74cc" text-anchor="middle" dy="0.33em">Neo-</text>
+<text x="1135.26" y="378.41" font-size="14.50" fill="#ff74cc" text-anchor="middle" dy="0.33em">archeano</text>
+<rect x="1095.26" y="388.95" width="80.00" height="39.47" fill="#170812" stroke="#a8309c" stroke-width="0.7"/>
+<text x="1135.26" y="402.38" font-size="14.50" fill="#ff74cc" text-anchor="middle" dy="0.33em">Meso-</text>
+<text x="1135.26" y="414.98" font-size="14.50" fill="#ff74cc" text-anchor="middle" dy="0.33em">archeano</text>
+<rect x="1095.26" y="428.42" width="80.00" height="40.53" fill="#170812" stroke="#a8309c" stroke-width="0.7"/>
+<text x="1135.26" y="442.38" font-size="14.50" fill="#ff74cc" text-anchor="middle" dy="0.33em">Paleo-</text>
+<text x="1135.26" y="454.98" font-size="14.50" fill="#ff74cc" text-anchor="middle" dy="0.33em">archeano</text>
+<rect x="1095.26" y="468.95" width="80.00" height="40.00" fill="#2a0c28" stroke="#a8309c" stroke-width="0.7"/>
+<text x="1135.26" y="482.65" font-size="14.50" fill="#ff74cc" text-anchor="middle" dy="0.33em">Eo-</text>
+<text x="1135.26" y="495.25" font-size="14.50" fill="#ff74cc" text-anchor="middle" dy="0.33em">archeano</text>
+<rect x="1175.79" y="355.26" width="100.53" height="33.69" fill="#120610" stroke="#a8309c" stroke-width="0.7"/>
+<rect x="1175.79" y="388.95" width="100.53" height="39.47" fill="#120610" stroke="#a8309c" stroke-width="0.7"/>
+<rect x="1175.79" y="428.42" width="100.53" height="40.53" fill="#120610" stroke="#a8309c" stroke-width="0.7"/>
+<rect x="1175.79" y="468.95" width="100.53" height="40.00" fill="#2a0c28" stroke="#a8309c" stroke-width="0.7"/>
+<rect x="1175.79" y="97.37" width="100.53" height="17.37" fill="#150a0d" stroke="#a8742a" stroke-width="0.7"/>
+<text x="1222.05" y="106.05" font-size="14.00" fill="#f4b070" text-anchor="middle" dy="0.33em">Ediacarano</text>
+<use href="#spike" x="1262.82" y="100.55" width="11" height="11"/>
+<rect x="1175.79" y="114.74" width="100.53" height="22.63" fill="#150a0d" stroke="#a8742a" stroke-width="0.7"/>
+<text x="1226.05" y="126.05" font-size="14.00" fill="#f4b070" text-anchor="middle" dy="0.33em">Criogeniano</text>
+<rect x="1175.79" y="137.37" width="100.53" height="26.31" fill="#150a0d" stroke="#a8742a" stroke-width="0.7"/>
+<text x="1226.05" y="150.53" font-size="14.00" fill="#f4b070" text-anchor="middle" dy="0.33em">Toniano</text>
+<rect x="1175.79" y="163.68" width="100.53" height="26.85" fill="#150a0d" stroke="#a8742a" stroke-width="0.7"/>
+<text x="1226.05" y="177.11" font-size="14.00" fill="#f4b070" text-anchor="middle" dy="0.33em">Steniano</text>
+<rect x="1175.79" y="190.53" width="100.53" height="25.79" fill="#150a0d" stroke="#a8742a" stroke-width="0.7"/>
+<text x="1226.05" y="203.42" font-size="14.00" fill="#f4b070" text-anchor="middle" dy="0.33em">Ectasiano</text>
+<rect x="1175.79" y="216.32" width="100.53" height="26.31" fill="#150a0d" stroke="#a8742a" stroke-width="0.7"/>
+<text x="1226.05" y="229.47" font-size="14.00" fill="#f4b070" text-anchor="middle" dy="0.33em">Calimmiano</text>
+<rect x="1175.79" y="242.63" width="100.53" height="26.84" fill="#150a0d" stroke="#a63a62" stroke-width="0.7"/>
+<text x="1226.05" y="256.05" font-size="14.00" fill="#f58fa0" text-anchor="middle" dy="0.33em">Statheriano</text>
+<rect x="1175.79" y="269.47" width="100.53" height="29.48" fill="#150a0d" stroke="#a63a62" stroke-width="0.7"/>
+<text x="1226.05" y="284.21" font-size="14.00" fill="#f58fa0" text-anchor="middle" dy="0.33em">Orosiriano</text>
+<rect x="1175.79" y="298.95" width="100.53" height="28.94" fill="#150a0d" stroke="#a63a62" stroke-width="0.7"/>
+<text x="1226.05" y="313.42" font-size="14.00" fill="#f58fa0" text-anchor="middle" dy="0.33em">Riaciano</text>
+<rect x="1175.79" y="327.89" width="100.53" height="27.37" fill="#150a0d" stroke="#a63a62" stroke-width="0.7"/>
+<text x="1226.05" y="341.58" font-size="14.00" fill="#f58fa0" text-anchor="middle" dy="0.33em">Sideriano</text>
+<text x="1316.84" y="98.42" font-size="9.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">538,8 ±0,2</text>
+<text x="1316.84" y="115.26" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">~ 635</text>
+<text x="1316.84" y="136.84" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">~ 720</text>
+<text x="1316.84" y="163.68" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">1000</text>
+<text x="1316.84" y="190.53" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">1200</text>
+<text x="1316.84" y="216.84" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">1400</text>
+<text x="1316.84" y="242.63" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">1600</text>
+<text x="1316.84" y="269.47" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">1800</text>
+<text x="1316.84" y="299.47" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">2050</text>
+<text x="1316.84" y="328.42" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">2300</text>
+<text x="1316.84" y="355.26" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">2500</text>
+<text x="1316.84" y="388.95" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">2800</text>
+<text x="1316.84" y="428.42" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">3200</text>
+<text x="1316.84" y="468.95" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">3600</text>
+<text x="1316.84" y="508.95" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">4031 ± 3</text>
+<text x="1316.84" y="547.89" font-size="12.50" fill="#f2f2f2" text-anchor="middle" dy="0.33em">4567</text>
+<use href="#clock" x="1269.29" y="157.18" width="13" height="13"/>
+<use href="#clock" x="1269.29" y="184.03" width="13" height="13"/>
+<use href="#clock" x="1269.29" y="210.34" width="13" height="13"/>
+<use href="#clock" x="1269.29" y="236.13" width="13" height="13"/>
+<use href="#clock" x="1269.29" y="262.97" width="13" height="13"/>
+<use href="#clock" x="1269.29" y="292.97" width="13" height="13"/>
+<use href="#clock" x="1269.29" y="321.92" width="13" height="13"/>
+<use href="#clock" x="1269.29" y="348.76" width="13" height="13"/>
+<use href="#clock" x="1269.29" y="382.45" width="13" height="13"/>
+<use href="#clock" x="1269.29" y="421.92" width="13" height="13"/>
+<use href="#clock" x="1269.29" y="462.45" width="13" height="13"/>
+<use href="#clock" x="1269.29" y="502.45" width="13" height="13"/>
+<use href="#clock" x="1269.29" y="541.39" width="13" height="13"/>
+<text x="1072.11" y="90.53" font-size="13.50" fill="#f0f0f0" text-anchor="start" dy="0.33em" transform="rotate(-62 1072.11 90.53)">Eonotema / Eone</text>
+<text x="1103.68" y="90.53" font-size="13.50" fill="#f0f0f0" text-anchor="start" dy="0.33em" transform="rotate(-62 1103.68 90.53)">Eratema / Era</text>
+<text x="1182.63" y="90.53" font-size="13.50" fill="#f0f0f0" text-anchor="start" dy="0.33em" transform="rotate(-62 1182.63 90.53)">Sistema / Periodo</text>
+<text x="1261.58" y="91.58" font-size="11.50" fill="#f0f0f0" text-anchor="start" dy="0.33em" transform="rotate(-90 1261.58 91.58)">GSSP</text>
+<text x="1273.16" y="91.58" font-size="11.50" fill="#f0f0f0" text-anchor="start" dy="0.33em" transform="rotate(-90 1273.16 91.58)">GSSA</text>
+<text x="1322.84" y="74.74" font-size="13.50" fill="#f0f0f0" text-anchor="middle" dy="0.33em">Età numerica</text>
+<text x="1322.84" y="86.32" font-size="13.50" fill="#f0f0f0" text-anchor="middle" dy="0.33em">(Ma)</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo3MDZlOGIwZC04ZWVlLTQ5OGItOTk5My1mOTNmNzdlMDEyYzMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaM6X+uiG0uyz+E8jFYgRv9MAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplYmY1ZTg1OS1mZmJmLTRkZDgtYjMyOS0yMjhiNTU3NTZiNzVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoN7TU9s3plqP56/VESpbwOwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggV/BEqiYNBSrjSBNB3K7iWNp7EDPMT5WEuEbnZ8Y+wuykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDIgOtC4KuxN2r+pGt2BAZIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRKAAAAAAAAAAAAAGRoYXNoWCBUj6JoNsyb8OqtahG20TMnS2a+ZW9IM+32y3DMoS3p5WRuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBoAAREqZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjcwNmU4YjBkLThlZWUtNDk4Yi05OTkzLWY5M2Y3N2UwMTJjMy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmI0NzMwZDM3LTRjZTMtNDcwNC1iNDIzLTZiYzRjNWE0NGJiZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBX8ESqJg0FKuNIE0HcruJY2nsQM8xPlYS4Rudnxj7C7KJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggU2hR+ruHslANjfzLJkmpriym9zhmFlexJNCUp2fUGzaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggdAZL25x3cqlCHzr9xg3T4H/bDnbS1o1ekhHKKFWK+NV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQC0erZTtzyhASuLKiTBqrQBAQsYjUrG1Ri1TRsL0LlXVLxMczsgwHfgnZOfg+TqYln8tPV0bI7mwfFG4OkpX2Dk=</c2pa:manifest></metadata></svg>
