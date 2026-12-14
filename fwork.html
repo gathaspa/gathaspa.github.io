@@ -37,8 +37,15 @@
         </tr>
     </tbody>
     </table>
-        <table style="border-color: #444444;" border="2" cellspacing="1" width="1280" bgcolor="#666666" >
+
+    <table style="border-color: #444444;" border="2" cellspacing="1" width="1280" bgcolor="#666666" >
     <tbody>
+        <tr>
+          <td align="center" colspan="2"><br>
+            <button onclick="nascondi('localities')" style="background: none; border-radius: 0px; padding: 10px; font-size: 24px; color: white; cursor: pointer; font-family: 'Times New Roman';">Show/Hide</button>
+            <br><br><img id="localities" src="resources/localities.svg" width="1160" style="border: 4px ridge #444444;"><br><br><br>
+          </td>
+        </tr>
         <tr> 
           <td width="313">
            <h3 align="center">
@@ -91,6 +98,14 @@
         </tr>
     </tbody>
     </table>
+
+    <script>
+    function nascondi(id) {
+      let img = document.getElementById(id);
+      img.hidden = !img.hidden;
+    }
+    </script>
+
     </center>
   </body>
 </html>
